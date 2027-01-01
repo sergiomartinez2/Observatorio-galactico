@@ -1,0 +1,4 @@
+# El motor y las voces se guardan tal cual, sin tocar los finales de línea
+voces/motor/** -text
+# GitHub no admite archivos de más de 100 MB: la voz de Vesper va con Git LFS
+voces/motor/modelos/vesper/voz.onnx filter=lfs diff=lfs merge=lfs -text

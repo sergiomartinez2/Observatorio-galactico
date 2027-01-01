@@ -1,0 +1,11 @@
+# Solo las librerías de la raíz: las de voces/motor sí se suben
+/node_modules/
+/build/
+/dist/
+/coverage/
+.claude/
+.aistudio/
+.DS_Store
+*.log
+.env*
+!.env.example

@@ -1,0 +1,6 @@
+{
+  "name": "Observatorio Galáctico",
+  "description": "Simulación astrofísica 2D de ciencia ficción dura en WebGL con evolución de civilizaciones, propagación a velocidad de la luz y soporte opcional para tres IAs locales vía Ollama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

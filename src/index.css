@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-void: #05070b;
+  --color-panel: #0a0e16;
+  --color-surface: #0f1520;
+  --color-hairline: #1c2536;
+  --color-aethel: #00e5ff;
+  --color-kryll: #ff6d00;
+  --color-vesper: #9d7bff;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #05070b;
+  color: #e6ecf2;
+  font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 2px;
+}
+
+/* Subtle observatory scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #070a10;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b4f6e;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #56709a;
+}
+
+/* Soft entrance for panels, windows and notices */
+.aparece {
+  animation: aparece 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@keyframes aparece {
+  from {
+    opacity: 0;
+    transform: translateY(0.6rem);
+  }
+}
+
+/** Shutter of the photo mode */
+.destello {
+  opacity: 0;
+  animation: destello 0.45s ease-out;
+}
+@keyframes destello {
+  from {
+    opacity: 0.55;
+  }
+}
+
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* What is left to decide before they hang up */
+@keyframes se-agota {
+  to {
+    transform: scaleX(0);
+  }
+}
+.se-agota {
+  transform-origin: left;
+  animation: se-agota 14s linear forwards;
+}
